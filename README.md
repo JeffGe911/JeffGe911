@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/jeff-header.svg?v=burgundy" width="100%" alt="Jeff Ge. I like building ambitious products with data and AI. Open to 2027 full-time opportunities in Product, Data and AI." />
+  <img src="assets/jeff-burgundy.svg" width="100%" alt="Jeff Ge. I like building ambitious products with data and AI. Open to 2027 full-time opportunities in Product, Data and AI." />
 </p>
 
 <p align="center">
