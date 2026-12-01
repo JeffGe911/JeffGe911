@@ -1,33 +1,97 @@
-# Hi, I'm Jeff
+<p align="center">
+  <img src="assets/jeff-header.svg" width="100%" alt="Jeff Ge. I like building ambitious products with data and AI. Open to 2027 full-time opportunities in Product, Data and AI." />
+</p>
 
-## I like building ambitious products with data and AI.
+<p align="center">
+  <strong>Founder @ DuoSky · USC M.S. Spatial Data Science, expected December 2026</strong><br/>
+  <strong>Open to 2027 full-time opportunities in Product, Data &amp; AI.</strong><br/>
+  Los Angeles · Open to U.S. relocation and travel
+</p>
 
-**Open to 2027 full-time opportunities in Product, Data & AI.**
-
-**Founder @ DuoSky · USC M.S. Spatial Data Science, expected December 2026**
-
-Los Angeles · Open to U.S. relocation and travel
+<p align="center">
+  <a href="https://jeffge.dev"><img src="https://img.shields.io/badge/Portfolio-0D1828?style=for-the-badge&amp;logo=safari&amp;logoColor=80E8D5" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/jeff911"><img src="https://img.shields.io/badge/LinkedIn-0D1828?style=for-the-badge&amp;logoColor=80E8D5" alt="LinkedIn" /></a>
+  <a href="mailto:jeff152152@gmail.com"><img src="https://img.shields.io/badge/Email-0D1828?style=for-the-badge&amp;logo=gmail&amp;logoColor=80E8D5" alt="Email" /></a>
+  <a href="PROJECTS.md"><img src="https://img.shields.io/badge/All_Projects_↗-0D1828?style=for-the-badge&amp;logo=github&amp;logoColor=80E8D5" alt="Complete project directory" /></a>
+</p>
 
 I care about what people need, what we can learn from data, and getting good ideas into the real world.
 
-[Portfolio](https://jeffge.dev) · [LinkedIn](https://www.linkedin.com/in/jeff911) · [Email](mailto:jeff152152@gmail.com) · **[All projects →](PROJECTS.md)**
+## Selected work
 
-## Things I've built
+<table>
+<tr>
+<td width="33%" valign="top">
 
-- **UNIM Innovation · Data Science Intern · 2025:** built reporting and planning tools with Finance, Operations, and Sales. My Python workflow reduced manual preparation of ERP-ready import files by approximately **90%**. I also built sales dashboards and a **52-week planning tool**, with guides and staff training. [Work details](docs/professional-work.md#unim-operational-data-tools)
-- **xHealth Group · Summer AI Engineering Intern · 2026:** owned a wearable-monitoring backend through **GCP deployment**, working with a mentor and downstream teammates. The work covered OAuth, ingestion, Python/SQL processing, and data-quality checks. I separately owned analytics and decision workflows in the team's AI-CRM platform. [Backend](docs/professional-work.md#xhealth-wearable-monitoring-platform) · [Team contribution](docs/professional-work.md#xhealth-ai-crm-analytics--decision-layer)
-- **DuoSky · 双辰 · Founder & Product Lead:** a **live trilingual beta**. I own product scope, UX, and release decisions, using feedback and product analytics to guide iteration. [Try it](https://duosky.app) · [Product decisions](docs/duosky.md)
+### 01 / UNIM Innovation
+**Data Science Intern · 2025**
+
+Built reporting and planning tools with Finance, Operations, and Sales.
+
+**≈90% less manual ERP preparation.** Python workflows for ERP-ready import files, sales dashboards, and a **52-week planning tool**, with guides and staff training.
+
+[Explore the work ↗](docs/professional-work.md#unim-operational-data-tools)
+
+</td>
+<td width="33%" valign="top">
+
+### 02 / xHealth Group
+**Summer AI Engineering Intern · 2026**
+
+Owned a wearable-monitoring backend through **GCP deployment**, working with a mentor and downstream teammates.
+
+OAuth, ingestion, Python/SQL processing, and data-quality checks. Separately owned analytics and decision workflows in the team's AI-CRM platform.
+
+[Backend ↗](docs/professional-work.md#xhealth-wearable-monitoring-platform) · [Team contribution ↗](docs/professional-work.md#xhealth-ai-crm-analytics--decision-layer)
+
+</td>
+<td width="33%" valign="top">
+
+### 03 / DuoSky · 双辰
+**Founder & Product Lead**
+
+A **live trilingual beta** connecting product ideas with real user feedback.
+
+I own product scope, UX, and release decisions, using feedback and product analytics to guide iteration.
+
+[Try DuoSky ↗](https://duosky.app) · [Product decisions ↗](docs/duosky.md)
+
+</td>
+</tr>
+</table>
 
 My path has taken me from economics and business analysis to data systems, AI applications, and product ownership.
 
-## More projects
+## Explore the collection
 
-**Local Qwen Engineering Assistant:** a personal local-LLM PoC for engineering tasks, with model integration, rules/model/hybrid comparisons, and evaluation on unseen cases. [Code & evaluation](https://github.com/JeffGe911/qwen-coding-agent-poc)
+| Products & web GIS | Business & data systems |
+| :--- | :--- |
+| Live products, interfaces, and geospatial experiences | Operational workflows, reporting, and planning |
+| [Explore projects ↗](PROJECTS.md#products--web-gis) | [Explore projects ↗](PROJECTS.md#business--data-systems) |
 
-Browse the **[complete project directory](PROJECTS.md)**, including all eight public project repositories, professional work, and live products:
+| Applied AI & agents | Analytics & quantitative finance |
+| :--- | :--- |
+| Model integration, practical tools, and evaluation | Data exploration, modeling, and quantitative projects |
+| [Explore projects ↗](PROJECTS.md#applied-ai--agents) | [Explore projects ↗](PROJECTS.md#analytics--quantitative-finance) |
 
-[Products & web GIS](PROJECTS.md#products--web-gis) · [Data & business systems](PROJECTS.md#business--data-systems) · [Applied AI & agents](PROJECTS.md#applied-ai--agents) · [Analytics & quantitative finance](PROJECTS.md#analytics--quantitative-finance)
+**[Browse the complete project directory →](PROJECTS.md)** for public repositories, professional work, and live products.
 
-I work with Python, SQL, PostgreSQL, FastAPI, JavaScript, GCP, Docker, Cloudflare, and geospatial tools. AI coding tools help me build faster; I own acceptance criteria, reviews, testing, and release decisions.
+<details>
+<summary><strong>Under the hood: tools, experiments, and how I build</strong></summary>
 
-I also make R&B, hip-hop, and soul as **JEdoubleF911**. [Explore both sides →](https://jeffge.dev)
+<br/>
+
+**Local Qwen Engineering Assistant:** a personal local-LLM PoC for engineering tasks, with model integration, rules/model/hybrid comparisons, and evaluation on unseen cases. [Code & evaluation ↗](https://github.com/JeffGe911/qwen-coding-agent-poc)
+
+I work with **Python · SQL · PostgreSQL · FastAPI · JavaScript · GCP · Docker · Cloudflare · geospatial tools**.
+
+AI coding tools help me build faster; I own acceptance criteria, reviews, testing, and release decisions.
+
+</details>
+
+---
+
+<p align="center">
+  Beyond the build, I make R&amp;B, hip-hop, and soul as <strong>JEdoubleF911</strong>.<br/>
+  <a href="https://jeffge.dev">Explore both sides ↗</a>
+</p>
