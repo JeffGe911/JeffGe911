@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  <a href="https://jeffge.dev"><img src="https://img.shields.io/badge/Portfolio-0D1828?style=for-the-badge&amp;logo=safari&amp;logoColor=80E8D5" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/jeff911"><img src="https://img.shields.io/badge/LinkedIn-0D1828?style=for-the-badge&amp;logoColor=80E8D5" alt="LinkedIn" /></a>
-  <a href="mailto:jeff152152@gmail.com"><img src="https://img.shields.io/badge/Email-0D1828?style=for-the-badge&amp;logo=gmail&amp;logoColor=80E8D5" alt="Email" /></a>
-  <a href="PROJECTS.md"><img src="https://img.shields.io/badge/All_Projects_↗-0D1828?style=for-the-badge&amp;logo=github&amp;logoColor=80E8D5" alt="Complete project directory" /></a>
+  <a href="https://jeffge.dev"><img src="https://img.shields.io/badge/Portfolio-60182B?style=for-the-badge&amp;logo=safari&amp;logoColor=FFF0E5" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/jeff911"><img src="https://img.shields.io/badge/LinkedIn-60182B?style=for-the-badge&amp;logoColor=FFF0E5" alt="LinkedIn" /></a>
+  <a href="mailto:jeff152152@gmail.com"><img src="https://img.shields.io/badge/Email-60182B?style=for-the-badge&amp;logo=gmail&amp;logoColor=FFF0E5" alt="Email" /></a>
+  <a href="PROJECTS.md"><img src="https://img.shields.io/badge/All_Projects_↗-60182B?style=for-the-badge&amp;logo=github&amp;logoColor=FFF0E5" alt="Complete project directory" /></a>
 </p>
 
 I care about what people need, what we can learn from data, and getting good ideas into the real world.
