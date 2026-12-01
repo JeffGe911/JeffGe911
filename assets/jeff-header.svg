@@ -1,25 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-<title id="title">Jeff Ge | Product, Data and AI</title><desc id="desc">Founder at DuoSky. Building ambitious products with data and AI. Open to full-time opportunities in 2027.</desc>
-<defs>
-<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080d19"/><stop offset="1" stop-color="#15243b"/></linearGradient>
-<linearGradient id="line"><stop stop-color="#63e8d3"/><stop offset=".55" stop-color="#78aaff"/><stop offset="1" stop-color="#ba94ff"/></linearGradient>
-<radialGradient id="glow"><stop stop-color="#3b65bc" stop-opacity=".32"/><stop offset="1" stop-color="#3b65bc" stop-opacity="0"/></radialGradient>
-<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#8198c4" stroke-opacity=".07"/></pattern>
-</defs>
-<rect width="1200" height="360" rx="20" fill="url(#bg)"/>
-<rect width="1200" height="360" rx="20" fill="url(#grid)"/>
-<ellipse cx="1040" cy="170" rx="340" ry="300" fill="url(#glow)"/>
-<path d="M840 300L1010 60L1155 300Z M900 215H1103 M939 160H1071" fill="none" stroke="url(#line)" stroke-opacity=".3"/>
-<ellipse cx="1010" cy="190" rx="140" ry="50" transform="rotate(-35 1010 190)" fill="none" stroke="#76b3ff" stroke-opacity=".4"/>
-<circle cx="1010" cy="190" r="88" fill="none" stroke="#78e5dc" stroke-opacity=".24"/>
-<circle cx="1010" cy="190" r="5" fill="#78e5dc"/><circle cx="1093" cy="131" r="5" fill="#baa0ff"/><circle cx="897" cy="259" r="4" fill="#78baff"/>
-<rect x="52" y="40" width="188" height="27" rx="13" fill="#64e7ce" fill-opacity=".1" stroke="#64e7ce" stroke-opacity=".3"/>
-<circle cx="69" cy="53.5" r="4" fill="#64e7ce"/>
-<text x="81" y="58" fill="#90f0dd" font-size="11" font-family="Arial,sans-serif" font-weight="700" letter-spacing="1.5">OPEN TO 2027 FULL TIME</text>
-<text x="50" y="146" fill="#f0f5ff" font-size="68" font-family="Arial,sans-serif" font-weight="700" letter-spacing="-2">Jeff Ge.</text>
-<text x="53" y="189" fill="#b6c7e4" font-size="22" font-family="Arial,sans-serif">I like building ambitious products with data and AI.</text>
-<rect x="53" y="220" width="44" height="3" rx="1.5" fill="url(#line)"/>
-<text x="53" y="260" fill="#e4edff" font-size="15" font-family="Arial,sans-serif" font-weight="700" letter-spacing="3">PRODUCT / DATA / AI</text>
-<text x="53" y="296" fill="#93a8cb" font-size="14" font-family="Arial,sans-serif">Founder @ DuoSky  ·  USC M.S. Spatial Data Science  ·  Los Angeles</text>
-<path d="M20 348H1180" stroke="url(#line)" stroke-opacity=".75" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+<title id="title">Jeff Ge | Product, Data and AI</title>
+<desc id="desc">Founder at DuoSky. Building ambitious products with data and AI. Open to full-time opportunities in 2027.</desc>
+<defs><linearGradient id="burgundy" x1="0" y1="0" x2="1" y2=".4"><stop stop-color="#350c16"/><stop offset=".6" stop-color="#68182b"/><stop offset="1" stop-color="#470f1c"/></linearGradient></defs>
+<rect width="1200" height="330" rx="12" fill="url(#burgundy)"/>
+<text x="58" y="57" fill="#edc7bd" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="3.2">OPEN TO 2027 FULL TIME</text>
+<text x="54" y="150" fill="#fff5ec" font-family="Georgia,'Times New Roman',serif" font-size="78" letter-spacing="-2">Jeff Ge.</text>
+<text x="58" y="195" fill="#f5ded4" font-family="Arial,sans-serif" font-size="22">I like building ambitious products with data and AI.</text>
+<text x="58" y="252" fill="#fff0e5" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3.5">PRODUCT / DATA / AI</text>
+<text x="58" y="287" fill="#d9b2ab" font-family="Arial,sans-serif" font-size="14">Founder @ DuoSky  ·  USC M.S. Spatial Data Science  ·  Los Angeles</text>
 </svg>
